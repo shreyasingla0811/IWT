@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;background:lightgray;margin:0;}
+header{background:navy;color:white;text-align:center;padding:2vh;}
+nav{background:black;padding:2vh;}
+nav a{color:white;margin:2vw;text-decoration:none;}
+.container{display:flex;flex-wrap:wrap;gap:2vw;padding:2vw;}
+.card{background:white;padding:2vw;width:25vw;flex:1 1 200px;}
+h2{color:navy;}
+p{font-size:1rem;}
+@media(max-width:600px){
+.container{flex-direction:column;}
+.card{width:auto;}
+nav a{display:inline-block;margin:1vw;}
+}
+@media(min-width:601px) and (max-width:900px){
+.card{width:40vw;}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Chitkara University News Portal</h1>
+<p>Latest News and Updates</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Sports</a>
+<a href="#">Education</a>
+<a href="#">Technology</a>
+</nav>
+<div class="container">
+<div class="card">
+<h2>Education News</h2>
+<p>Latest updates about education and examinations.</p>
+</div>
+<div class="card">
+<h2>Sports News</h2>
+<p>Get the latest sports news and updates.</p>
+</div>
+<div class="card">
+<h2>Technology News</h2>
+<p>Explore new technology and innovations.</p>
+</div>
+</div>
+</body>
+</html>

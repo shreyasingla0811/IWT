@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+        }
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            text-align: center;
+            border: 2px solid brown;
+            box-sizing: border-box;
+            flex: 1 1 200px;
+        }
+        button {
+            background-color: brown;
+            color: white;
+            padding: 8px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Chitkara University Food Menu</h1>
+    <div class="menu">
+        <div class="card">
+            <h2>Burger</h2>
+            <p>Price: ₹100</p>
+            <button>Order Now</button>
+        </div>
+        <div class="card">
+            <h2>Pizza</h2>
+            <p>Price: ₹200</p>
+            <button>Order Now</button>
+        </div>
+        <div class="card">
+            <h2>Sandwich</h2>
+            <p>Price: ₹80</p>
+            <button>Order Now</button>
+        </div>
+        <div class="card">
+            <h2>Cold Coffee</h2>
+            <p>Price: ₹90</p>
+            <button>Order Now</button>
+        </div>
+    </div>
+</body>
+</html>
